@@ -40,7 +40,7 @@ dados_atuais = {
                 'Temperatura do circuito Buck1 (°C)': 0,
                 'Temperatura do circuito Buck2 (°C)': 0,
             },
-            'Informações gerais': {
+            'Informacoes gerais': {
                 'Data': ""
             }
         }

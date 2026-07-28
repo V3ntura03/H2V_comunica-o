@@ -12,14 +12,14 @@ from datetime import datetime
 tax_acq = 60   # Intervalo desejado (segundos)
 
 dados_atuais = {
-            'Parâmetros CC': {
-                'Potência CC (W)': 0,
-                'Tensão CC (V)': 0,
-                'Tensão da bateria (V)': 0,
+            'Parametros CC': {
+                'Poeência CC (W)': 0,
+                'Tensao CC (V)': 0,
+                'Tensao da bateria (V)': 0,
                 'Corrente de carga da bateria (A)': 0,
                 'Energia descarregada da bateria no Dia (kWh)': 0,
             },
-            'Energia e Geração': {
+            'Energia e Geraçao': {
                 'Energia gerada no dia (kWh)': 0,
                 'Capacidade total instalada (kW)': 0,
                 'Energia descarregada hoje para a carga (kWh)': 0,
@@ -84,16 +84,16 @@ def buscar_growatt_loop():
                     d = Arduino['data']
 
                     # Parâmetros CC
-                    dados_atuais['Parâmetros CC']['Potência CC (W)'] = d.get('ppv', 0)
-                    dados_atuais['Parâmetros CC']['Tensão CC (V)'] = d.get('vpv', 0)
-                    dados_atuais['Parâmetros CC']['Tensão da bateria (V)'] = d.get('vBat', 0)
-                    dados_atuais['Parâmetros CC']['Corrente de carga da bateria (A)'] = d.get('chgCurr', 0)
-                    dados_atuais['Parâmetros CC']['Energia descarregada da bateria no Dia (kWh)'] = d.get('eBatDisChargeToday', 0)
+                    dados_atuais['Parametros CC']['Potencia CC (W)'] = d.get('ppv', 0)
+                    dados_atuais['Parametros CC']['Tensao CC (V)'] = d.get('vpv', 0)
+                    dados_atuais['Parametros CC']['Tensao da bateria (V)'] = d.get('vBat', 0)
+                    dados_atuais['Parametros CC']['Corrente de carga da bateria (A)'] = d.get('chgCurr', 0)
+                    dados_atuais['Parametros CC']['Energia descarregada da bateria no Dia (kWh)'] = d.get('eBatDisChargeToday', 0)
 
                     # Energia e Geração
-                    dados_atuais['Energia e Geração']['Energia gerada no dia (kWh)'] = d.get('etoday', 0)
-                    dados_atuais['Energia e Geração']['Capacidade total instalada (kW)'] = d.get('capacity', 0)
-                    dados_atuais['Energia e Geração']['Energia descarregada hoje para a carga (kWh)'] = d.get('eopDischrToday', 0)
+                    dados_atuais['Energia e Geraçao']['Energia gerada no dia (kWh)'] = d.get('etoday', 0)
+                    dados_atuais['Energia e Geraçao']['Capacidade total instalada (kW)'] = d.get('capacity', 0)
+                    dados_atuais['Energia e Geraçao']['Energia descarregada hoje para a carga (kWh)'] = d.get('eopDischrToday', 0)
 
                     # Parametros CA
                     dados_atuais['Parametros CA']['P_total_out (W)'] = d.get('sysOut', 0)
@@ -111,7 +111,7 @@ def buscar_growatt_loop():
                     dados_atuais['Temperatura e monitoramento interno']['Temperatura do circuito Buck2 (°C)'] = d.get('buck2_NTCTemperature', 0)
 
                     # Informações gerais
-                    dados_atuais['Informações gerais']['Data'] = d.get('time', '')
+                    dados_atuais['Informacoes gerais']['Data'] = d.get('time', '')
 
                     
                     calendar_time = d.get('calendar', {}).get('time', {})
@@ -128,11 +128,11 @@ def buscar_growatt_loop():
                     horario_formatado = f"{h:02d}:{m:02d}:{s:02d}"
 
                     
-                    dados_atuais['Informações gerais']['Data'] = d.get('time', '')
-                    dados_atuais['Informações gerais']['Horas'] = h
-                    dados_atuais['Informações gerais']['Minutos'] = m
-                    dados_atuais['Informações gerais']['Segundos'] = s
-                    dados_atuais['Informações gerais']['Horario_Formatado'] = horario_formatado
+                    dados_atuais['Informacoes gerais']['Data'] = d.get('time', '')
+                    dados_atuais['Informacoes gerais']['Horas'] = h
+                    dados_atuais['Informacoes gerais']['Minutos'] = m
+                    dados_atuais['Informacoes gerais']['Segundos'] = s
+                    dados_atuais['Informacoes gerais']['Horario_Formatado'] = horario_formatado
 
                     #nome_arquivo = fr"C:\Users\boave\OneDrive\Desktop\Pasta Pessoal - Boaventura Filho\Estagio\H2V\Projeto\Comunicação\Saída\dados_inversor_Atual.json"
 

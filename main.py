@@ -5,7 +5,7 @@ import threading
 from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from datetime import datetime
-print('a')
+
 
 
 

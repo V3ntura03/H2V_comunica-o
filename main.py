@@ -13,7 +13,7 @@ tax_acq = 60   # Intervalo desejado (segundos)
 
 dados_atuais = {
             'Parametros CC': {
-                'Poeência CC (W)': 0,
+                'Potencia CC (W)': 0,
                 'Tensao CC (V)': 0,
                 'Tensao da bateria (V)': 0,
                 'Corrente de carga da bateria (A)': 0,

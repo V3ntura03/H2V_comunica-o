@@ -19,7 +19,7 @@ dados_atuais = {
                 'Corrente de carga da bateria (A)': 0,
                 'Energia descarregada da bateria no Dia (kWh)': 0,
             },
-            'Energia e Geraçao': {
+            'Energia e Geracao': {
                 'Energia gerada no dia (kWh)': 0,
                 'Capacidade total instalada (kW)': 0,
                 'Energia descarregada hoje para a carga (kWh)': 0,
@@ -91,9 +91,9 @@ def buscar_growatt_loop():
                     dados_atuais['Parametros CC']['Energia descarregada da bateria no Dia (kWh)'] = d.get('eBatDisChargeToday', 0)
 
                     # Energia e Geração
-                    dados_atuais['Energia e Geraçao']['Energia gerada no dia (kWh)'] = d.get('etoday', 0)
-                    dados_atuais['Energia e Geraçao']['Capacidade total instalada (kW)'] = d.get('capacity', 0)
-                    dados_atuais['Energia e Geraçao']['Energia descarregada hoje para a carga (kWh)'] = d.get('eopDischrToday', 0)
+                    dados_atuais['Energia e Geracao']['Energia gerada no dia (kWh)'] = d.get('etoday', 0)
+                    dados_atuais['Energia e Geracao']['Capacidade total instalada (kW)'] = d.get('capacity', 0)
+                    dados_atuais['Energia e Geracao']['Energia descarregada hoje para a carga (kWh)'] = d.get('eopDischrToday', 0)
 
                     # Parametros CA
                     dados_atuais['Parametros CA']['P_total_out (W)'] = d.get('sysOut', 0)

@@ -146,14 +146,10 @@ def buscar_growatt_loop():
 
                 else:
                     print(f"Erro da API Growatt: {Arduino.get('error_msg')}")
-                    #break
-
             except httpx.HTTPStatusError as e:
                 print(f"Erro HTTP {e.response.status_code}")
-                break
             except Exception as e:
                 print(f"Erro na requisição: {e}")
-                break
 
             tempo_processamento = time.time() - inicio_ciclo
             tempo_para_dormir = tax_acq - tempo_processamento

@@ -69,7 +69,7 @@ def buscar_growatt_loop():
 
 
             requisicoes_feitas = 0
-            meu_timeout = httpx.Timeout(10.0)
+            meu_timeout = httpx.Timeout(25.0)
             timestamp_inicio = datetime.now().strftime("%Y%m%d_%H%M%S")
 
 

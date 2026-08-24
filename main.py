@@ -10,7 +10,7 @@ from datetime import datetime
 
 
 
-tax_acq = 15   # Intervalo desejado (segundos)
+tax_acq = 60   # Intervalo desejado (segundos)
 
 dados_atuais = {
             'Parametros CC': {
